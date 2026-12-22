@@ -1,6 +1,6 @@
 ![Le Huy Hoang · Full-Stack .NET Developer · Ho Chi Minh City, Vietnam](./header.svg)
 
-[**Portfolio ↗**](https://hoanglh.id.vn/) &nbsp; · &nbsp; [**CV ↗**](https://raw.githubusercontent.com/hoanglh-dev/portfolio/main/public/cv.pdf) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/huy-hoang-le-03b57b353/) &nbsp; · &nbsp; [Email](mailto:lhuyhoang18903@gmail.com)
+[**Portfolio ↗**](https://hoanglh.id.vn/) &nbsp; · &nbsp; [**CV ↗**](https://hoanglh.id.vn/cv.pdf) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/huy-hoang-le-03b57b353/) &nbsp; · &nbsp; [Email](mailto:lhuyhoang18903@gmail.com)
 
 Full-stack .NET developer in Ho Chi Minh City with 1.5+ years in production: **C# / ASP.NET Core** APIs, EF Core and MySQL, plus **Next.js / TypeScript** frontends. I own features end to end - design, implementation, testing and review - and work closely with frontend teams.
 
@@ -23,9 +23,9 @@ Publishing platform for a university research lab: a Next.js dashboard for publi
 
 A Clean Architecture ASP.NET Core API: layered projects, EF Core with SQLite, JWT authentication, xUnit tests, GitHub Actions CI and Docker. The [product update flow](https://github.com/hoanglh-dev/dotnet-clean-arch-api) keeps an invalid stock update from corrupting the record.
 
-### [Portfolio](https://github.com/hoanglh-dev/portfolio) · Frontend project
+### [Portfolio](https://hoanglh.id.vn) · Frontend project
 
-React Three Fiber connects a 3D scene to scroll position. The [scroll controller](https://github.com/hoanglh-dev/portfolio/blob/main/components/PhoenixScroller.tsx) shows how the animation follows the reader through the page.
+A Next.js and React Three Fiber portfolio with scroll-driven 3D scenes and a contact form, deployed on Vercel.
 
 ## Experience
 
