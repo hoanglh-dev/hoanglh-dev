@@ -19,6 +19,10 @@ Publishing platform for a university research lab: a Next.js dashboard for publi
 
 [Browse the frontend](https://github.com/hoanglh-dev/visionlab_client) &nbsp; · &nbsp; [Explore the API](https://github.com/hoanglh-dev/visionlab_api) &nbsp; · &nbsp; [See how the publication editor works](https://github.com/hoanglh-dev/visionlab_client/blob/main/pages/admin/publications/index.tsx)
 
+### [dotnet-clean-arch-api](https://github.com/hoanglh-dev/dotnet-clean-arch-api) · .NET sample
+
+A Clean Architecture ASP.NET Core API: layered projects, EF Core with SQLite, JWT authentication, xUnit tests, GitHub Actions CI and Docker. The [product update flow](https://github.com/hoanglh-dev/dotnet-clean-arch-api) keeps an invalid stock update from corrupting the record.
+
 ### [Portfolio](https://github.com/hoanglh-dev/portfolio) · Frontend project
 
 React Three Fiber connects a 3D scene to scroll position. The [scroll controller](https://github.com/hoanglh-dev/portfolio/blob/main/components/PhoenixScroller.tsx) shows how the animation follows the reader through the page.
