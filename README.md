@@ -1,26 +1,25 @@
-### Hi there 👋 I'm Huy Hoang
+![Le Huy Hoang · Full-Stack .NET Developer · Ho Chi Minh City, Vietnam](./header.svg)
 
-**.NET & Full-Stack Developer** based in Ho Chi Minh City, Vietnam.
+[**Portfolio ↗**](https://hoanglh.id.vn/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/huy-hoang-le-03b57b353/) &nbsp; · &nbsp; [Email](mailto:lhuyhoang18903@gmail.com)
 
-I build and maintain enterprise software with **C# / ASP.NET Core**, **SQL Server / MySQL**, and modern web frontends with **Next.js / React / TypeScript**.
+I build business applications with **C# and ASP.NET Core**. My work ranges from keeping retail checkout data in sync to building assessment tools for students.
 
-- 💼 Full-Stack Developer at **Juvenis Maxime** (ASP.NET Core 9 · Next.js · MySQL · Azure)
-- 🧰 Previously maintained a large Japanese retail POS platform at **VINX Vietnam**
-- 🎯 Focus: Clean Architecture, backend performance, pragmatic full-stack delivery
-- 🌐 Portfolio: [portfolio-richielios-projects.vercel.app](https://portfolio-richielios-projects.vercel.app)
-- 📫 Reach me: [lhuyhoang18903@gmail.com](mailto:lhuyhoang18903@gmail.com)
+## Selected work
 
-**Tech I work with**
+### [Product catalog API](https://github.com/richieLio/dotnet-clean-arch-api) · Public code sample
 
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+What happens when a client changes a product’s price and submits a negative stock count in the same request? The API rejects the entire update. An integration test reads the record back from SQLite to verify that every field stayed intact.
+
+[Follow the request](https://github.com/richieLio/dotnet-clean-arch-api#what-happens-when-a-stock-update-fails) &nbsp; · &nbsp; [Read the HTTP tests](https://github.com/richieLio/dotnet-clean-arch-api/blob/main/tests/CleanArch.ApiTests/ProductsApiTests.cs) &nbsp; · &nbsp; [View CI runs](https://github.com/richieLio/dotnet-clean-arch-api/actions)
+
+### [VisionLab](https://visionlab.ai.vn/) · Freelance project
+
+I built a publishing platform for a university research lab. Staff manage publications, member profiles and news through a role-based CMS. Next.js renders the public pages, and an ASP.NET Core API handles data in MySQL and image uploads to Cloudflare R2.
+
+## Experience
+
+**[Juvenis Maxime](https://jsp.juvenismaxime.com/)** · Full-Stack Developer · Jul 2026 – Present<br>
+I co-built the mission and assessment flow, including answer validation, scoring and leaderboards. I also integrated Azure Blob Storage for uploads and Azure Service Bus for background work.
+
+**VINX Vietnam** · Full-Stack Developer · Jul 2025 – Jun 2026<br>
+I maintained POS4U for Japanese retailers, implemented asynchronous data sync between checkout terminals and the back office, and worked with teams in Japan to investigate production issues.
