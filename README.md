@@ -1,25 +1,40 @@
 ![Le Huy Hoang · Full-Stack .NET Developer · Ho Chi Minh City, Vietnam](./header.svg)
 
-[**Portfolio ↗**](https://hoanglh.id.vn/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/huy-hoang-le-03b57b353/) &nbsp; · &nbsp; [Email](mailto:lhuyhoang18903@gmail.com)
+[**Portfolio ↗**](https://hoanglh.id.vn/) &nbsp; · &nbsp; [**CV ↗**](https://raw.githubusercontent.com/hoanglh-dev/portfolio/main/public/cv.pdf) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/huy-hoang-le-03b57b353/) &nbsp; · &nbsp; [Email](mailto:lhuyhoang18903@gmail.com)
 
-I build business applications with **C# and ASP.NET Core**. My work ranges from keeping retail checkout data in sync to building assessment tools for students.
+Full-stack .NET developer in Ho Chi Minh City with 1.5+ years in production: **C# / ASP.NET Core** APIs, EF Core and MySQL, plus **Next.js / TypeScript** frontends. I own features end to end - design, implementation, testing and review - and work closely with frontend teams.
+
+## Skills
+
+- **Backend**: C#, .NET / ASP.NET Core, Clean Architecture, EF Core, LINQ, REST APIs, JWT, SignalR, WCF, background services
+- **Data**: MySQL, SQL Server, schema design, indexing, EF Core migrations, in-memory caching
+- **Cloud & DevOps**: Azure (Blob Storage, Service Bus, Key Vault, VMs), Cloudflare Workers / D1 / R2, Docker, Kubernetes (k3s), GitHub Actions
+- **Frontend**: React, Next.js, TypeScript, Tailwind CSS
 
 ## Selected work
 
 ### [VisionLab](https://visionlab.ai.vn/) · Freelance project
 
-I built a publishing platform for a university research lab. Editors manage publications, member profiles and news through a Next.js dashboard. I migrated the API from ASP.NET Core and MySQL to Hono on Cloudflare Workers with D1 and R2. The API repository keeps the [original ASP.NET Core controllers](https://github.com/hoanglh-dev/visionlab_api/tree/main/dotnet/API/Controller) and MySQL schema next to the Worker, so both sides of the migration are readable.
+Publishing platform for a university research lab: a Next.js dashboard for publications, members and news, and the API behind it. The API started as ASP.NET Core + EF Core / MySQL and now runs on Cloudflare Workers with Hono, D1 and R2. The repository keeps the [original ASP.NET Core controllers](https://github.com/hoanglh-dev/visionlab_api/tree/main/dotnet/API/Controllers) and MySQL schema next to the Worker, so both sides of the migration are readable.
 
 [Browse the frontend](https://github.com/hoanglh-dev/visionlab_client) &nbsp; · &nbsp; [Explore the API](https://github.com/hoanglh-dev/visionlab_api) &nbsp; · &nbsp; [See how the publication editor works](https://github.com/hoanglh-dev/visionlab_client/blob/main/pages/admin/publications/index.tsx)
 
 ### [Portfolio](https://github.com/hoanglh-dev/portfolio) · Frontend project
 
-I used React Three Fiber to connect a 3D scene to scroll position in an earlier version of my portfolio. The [scroll controller](https://github.com/hoanglh-dev/portfolio/blob/main/components/PhoenixScroller.tsx) shows how the animation follows the reader through the page.
+React Three Fiber connects a 3D scene to scroll position. The [scroll controller](https://github.com/hoanglh-dev/portfolio/blob/main/components/PhoenixScroller.tsx) shows how the animation follows the reader through the page.
 
 ## Experience
 
 **[Juvenis Maxime](https://jsp.juvenismaxime.com/)** · Full-Stack Developer · Jul 2026 – Present<br>
-I co-built the mission and assessment flow, including answer validation, scoring and leaderboards. I also integrated Azure Blob Storage for uploads and Azure Service Bus for background work.
+Career-simulation platform with a Next.js frontend and an ASP.NET Core 9 Clean Architecture API (EF Core + MySQL). I co-built the mission and assessment flow - answer validation, scoring, leaderboards - and integrated Azure Blob Storage and Azure Service Bus background workers.
 
-**VINX Vietnam** · Full-Stack Developer · Jul 2025 – Jun 2026<br>
-I maintained POS4U for Japanese retailers, implemented asynchronous data sync between checkout terminals and the back office, and worked with teams in Japan to investigate production issues.
+**VINX Vietnam** · Full-Stack Developer · POS4U · Jul 2025 – Jun 2026<br>
+Maintained the POS4U retail payment system (58 solutions, ~6,400 C# files) for Japanese store deployments. Implemented asynchronous terminal-to-back-office sync with Azure Queue and Blob Storage, kept WCF services and background tasks responsive, wrote unit tests and root-cause reports, and coordinated fixes with engineering teams in Japan.
+
+## Education
+
+**FPT University** · Bachelor of Software Engineering · 2021 – 2025
+
+## Languages
+
+Vietnamese (native) · English (upper-intermediate, TOEIC 705)
