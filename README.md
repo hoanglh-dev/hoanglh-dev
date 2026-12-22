@@ -10,7 +10,7 @@ I build business applications with **C# and ASP.NET Core**. My work ranges from 
 
 I built a publishing platform for a university research lab. Editors manage publications, member profiles and news through a Next.js dashboard. I migrated the API from ASP.NET Core and MySQL to Hono on Cloudflare Workers with D1 and R2.
 
-[Browse the frontend](https://github.com/hoanglh-dev/visionlab_client) &nbsp; · &nbsp; [See how the publication editor works](https://github.com/hoanglh-dev/visionlab_client/blob/main/pages/admin/publications/index.tsx)
+[Browse the frontend](https://github.com/hoanglh-dev/visionlab_client) &nbsp; · &nbsp; [Explore the API](https://github.com/hoanglh-dev/visionlab_api) &nbsp; · &nbsp; [See how the publication editor works](https://github.com/hoanglh-dev/visionlab_client/blob/main/pages/admin/publications/index.tsx)
 
 ### [Portfolio](https://github.com/hoanglh-dev/portfolio) · Frontend project
 
