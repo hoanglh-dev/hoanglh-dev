@@ -6,11 +6,11 @@ I build business applications with **C# and ASP.NET Core**. My work ranges from 
 
 ## Selected work
 
-### [Product catalog API](https://github.com/richieLio/dotnet-clean-arch-api) · Public code sample
+### [Product catalog API](https://github.com/hoanglh-dev/dotnet-clean-arch-api) · Public code sample
 
 What happens when a client changes a product’s price and submits a negative stock count in the same request? The API rejects the entire update. An integration test reads the record back from SQLite to verify that every field stayed intact.
 
-[Follow the request](https://github.com/richieLio/dotnet-clean-arch-api#what-happens-when-a-stock-update-fails) &nbsp; · &nbsp; [Read the HTTP tests](https://github.com/richieLio/dotnet-clean-arch-api/blob/main/tests/CleanArch.ApiTests/ProductsApiTests.cs) &nbsp; · &nbsp; [View CI runs](https://github.com/richieLio/dotnet-clean-arch-api/actions)
+[Follow the request](https://github.com/hoanglh-dev/dotnet-clean-arch-api#what-happens-when-a-stock-update-fails) &nbsp; · &nbsp; [Read the HTTP tests](https://github.com/hoanglh-dev/dotnet-clean-arch-api/blob/main/tests/CleanArch.ApiTests/ProductsApiTests.cs) &nbsp; · &nbsp; [View CI runs](https://github.com/hoanglh-dev/dotnet-clean-arch-api/actions)
 
 ### [VisionLab](https://visionlab.ai.vn/) · Freelance project
 
