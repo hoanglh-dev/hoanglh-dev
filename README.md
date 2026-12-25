@@ -19,10 +19,6 @@ Publishing platform for a university research lab: a Next.js dashboard for publi
 
 [Browse the frontend](https://github.com/hoanglh-dev/visionlab_client) &nbsp; · &nbsp; [Explore the API](https://github.com/hoanglh-dev/visionlab_api) &nbsp; · &nbsp; [See how the publication editor works](https://github.com/hoanglh-dev/visionlab_client/blob/main/pages/admin/publications/index.tsx)
 
-### [dotnet-clean-arch-api](https://github.com/hoanglh-dev/dotnet-clean-arch-api) · .NET sample
-
-A Clean Architecture ASP.NET Core API: layered Domain / Application / Infrastructure / API projects, EF Core with SQLite, JWT authentication, xUnit tests, GitHub Actions CI and Docker.
-
 ### [Portfolio](https://hoanglh.id.vn) · Frontend project
 
 A Next.js and TypeScript portfolio deployed on Vercel, with a server-side contact form and a downloadable CV.
