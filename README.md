@@ -1,15 +1,15 @@
-![Le Huy Hoang · Full-Stack .NET Developer · Ho Chi Minh City, Vietnam](./header.svg)
+![Le Huy Hoang · .NET Backend Developer · Ho Chi Minh City, Vietnam](./header.svg)
 
-[**Portfolio ↗**](https://hoanglh.id.vn/) &nbsp; · &nbsp; [**CV ↗**](https://hoanglh.id.vn/cv.pdf) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/huy-hoang-le-03b57b353/) &nbsp; · &nbsp; [Email](mailto:lhuyhoang18903@gmail.com)
+[**Portfolio ↗**](https://hoanglh.id.vn/) &nbsp; · &nbsp; [**CV ↗**](https://hoanglh.id.vn/cv.pdf) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/huy-hoang-le-03b57b353/) &nbsp; · &nbsp; [GitHub ↗](https://github.com/hoanglh-dev) &nbsp; · &nbsp; [Email](mailto:lhuyhoang18903@gmail.com)
 
-Full-stack .NET developer in Ho Chi Minh City with 1.5+ years in production: **C# / ASP.NET Core** APIs, EF Core and MySQL, plus **Next.js / TypeScript** frontends. I own features end to end - design, implementation, testing and review - and work closely with frontend teams.
+Backend-focused full-stack developer in Ho Chi Minh City with 1.5 years of .NET experience across full-time POS maintenance and a part-time product role: **C# / ASP.NET Core** APIs, EF Core, SQL Server and MySQL, plus **Next.js / TypeScript**.
 
 ## Skills
 
-- **Backend**: C#, .NET / ASP.NET Core, Clean Architecture, EF Core, LINQ, REST APIs, JWT, SignalR, WCF, background services
+- **Backend**: C#, ASP.NET Core, ASP.NET Web API, ASP.NET Core Identity, EF Core, LINQ, Clean Architecture, REST APIs, JWT, background services, message queues, Hono
 - **Data**: MySQL, SQL Server, schema design, indexing, EF Core migrations, in-memory caching
-- **Cloud & DevOps**: Azure (Blob Storage, Service Bus, Key Vault, VMs), Cloudflare Workers / D1 / R2, Docker, Kubernetes (k3s), GitHub Actions
-- **Frontend**: React, Next.js, TypeScript, Tailwind CSS
+- **Cloud & DevOps**: Azure (Blob / Queue / Table Storage, Service Bus, WebJobs), Cloudflare Workers / D1 / R2, Docker, Kubernetes (k3s), Azure Container Registry, GitHub Actions, Serilog
+- **Frontend**: React, Next.js, TypeScript, Knockout.js, Tailwind CSS
 
 ## Selected work
 
@@ -21,19 +21,22 @@ Publishing platform for a university research lab: a Next.js dashboard for publi
 
 ### [dotnet-clean-arch-api](https://github.com/hoanglh-dev/dotnet-clean-arch-api) · .NET sample
 
-A Clean Architecture ASP.NET Core API: layered projects, EF Core with SQLite, JWT authentication, xUnit tests, GitHub Actions CI and Docker. The [product update flow](https://github.com/hoanglh-dev/dotnet-clean-arch-api) keeps an invalid stock update from corrupting the record.
+A Clean Architecture ASP.NET Core API: layered Domain / Application / Infrastructure / API projects, EF Core with SQLite, JWT authentication, xUnit tests, GitHub Actions CI and Docker.
 
 ### [Portfolio](https://hoanglh.id.vn) · Frontend project
 
-A Next.js and React Three Fiber portfolio with scroll-driven 3D scenes and a contact form, deployed on Vercel.
+A Next.js and TypeScript portfolio deployed on Vercel, with a server-side contact form and a downloadable CV.
 
 ## Experience
 
-**[Juvenis Maxime](https://jsp.juvenismaxime.com/)** · Full-Stack Developer · Jul 2026 – Present<br>
-Career-simulation platform with a Next.js frontend and an ASP.NET Core 9 Clean Architecture API (EF Core + MySQL). I co-built the mission and assessment flow - answer validation, scoring, leaderboards - and integrated Azure Blob Storage and Azure Service Bus background workers.
+**[Juvenis Maxime](https://jsp.juvenismaxime.com/)** · Full-Stack Developer · Jul 2026 – Present (Part-time)<br>
+Career-simulation platform with a Next.js frontend and an ASP.NET Core 9 + EF Core + MySQL API. I build the student mission runtime (57 screen-template keys), admin authoring tools with ETag content versioning and four content snapshots, ASP.NET Core Identity + JWT security (refresh-token rotation, single active session, email verification, guardian consent), Azure Blob direct uploads and Service Bus background jobs. Deploy with Docker and k3s via GitHub Actions.
 
-**VINX Vietnam** · Full-Stack Developer · POS4U · Jul 2025 – Jun 2026<br>
-Maintained the POS4U retail payment system (58 solutions, ~6,400 C# files) for Japanese store deployments. Implemented asynchronous terminal-to-back-office sync with Azure Queue and Blob Storage, kept WCF services and background tasks responsive, wrote unit tests and root-cause reports, and coordinated fixes with engineering teams in Japan.
+**VINX Vietnam** · .NET Developer · POS4U · Jul 2025 – Jun 2026<br>
+Maintained POS4U (58 .NET solutions, ~6,400 C# files) for YAOKO, a Japanese supermarket chain: fixed bugs across ASP.NET Web API 2 + Azure WebJobs cloud services, a Knockout.js back office, SQL Server stored procedures and Azure Queue / Blob / Table Storage. Worked on Yaoko Pay / Yaoko Point, PaySpreme, self-checkout, coupon / receipt and special-price master flows; wrote root-cause and fix reports plus release test evidence, and verified fixes with UAT, code review and production logs alongside Japan-based teams.
+
+**FPT Software** · .NET Developer Intern · Jan 2024 – Apr 2024<br>
+Ho Chi Minh City, Vietnam
 
 ## Education
 
